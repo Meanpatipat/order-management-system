@@ -1,0 +1,26 @@
+# Dependencies
+**/node_modules/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Build and framework output
+**/dist/
+**/.next/
+**/out/
+**/coverage/
+
+# Logs and local databases
+*.log
+*.sqlite
+*.sqlite3
+
+# Local IDE and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
